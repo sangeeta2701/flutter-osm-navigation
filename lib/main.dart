@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:open_street_map_app/screens/map_screen.dart';
+import 'package:open_street_map_app/features/map/screens/map_screen.dart';
 
 void main() {
   runApp(const MyApp());
