@@ -18,7 +18,11 @@ class ControlButton extends StatelessWidget {
         shadowColor: Colors.black26,
         child: InkWell(
           onTap: onTap,
-          child: Icon(icon),
+          borderRadius: BorderRadius.circular(12),
+          child: SizedBox(
+            height: 50,
+            width: 50,
+            child: Icon(icon,size: 20,color: color??Colors.grey.shade700,)),
         ),
       ),
     );
