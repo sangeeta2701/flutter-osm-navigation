@@ -7,8 +7,6 @@ import 'package:open_street_map_app/core/utils/sizedbox.dart';
 import 'package:open_street_map_app/features/map/provider/location_provider.dart';
 import 'package:open_street_map_app/features/map/provider/map_cpntroller_provider.dart';
 import 'package:open_street_map_app/features/map/widgets/map_controls.dart';
-import 'package:open_street_map_app/features/map/widgets/markers/destination_pin_marker.dart';
-import 'package:open_street_map_app/features/map/widgets/markers/navigation_marker.dart';
 import 'package:open_street_map_app/features/map/widgets/markers/user_location_marker.dart';
 
 class MapScreen extends ConsumerStatefulWidget {
