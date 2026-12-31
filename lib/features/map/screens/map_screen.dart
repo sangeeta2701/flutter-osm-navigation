@@ -8,6 +8,7 @@ import 'package:open_street_map_app/features/map/provider/location_provider.dart
 import 'package:open_street_map_app/features/map/provider/map_cpntroller_provider.dart';
 import 'package:open_street_map_app/features/map/widgets/map_controls.dart';
 import 'package:open_street_map_app/features/map/widgets/markers/user_location_marker.dart';
+import 'package:open_street_map_app/features/search/widgets/search_bar_widget.dart';
 
 class MapScreen extends ConsumerStatefulWidget {
   const MapScreen({super.key});
@@ -92,6 +93,13 @@ void _onMapReady(){
               // ))
             ],),
           ],),
+
+          //search bar
+          Positioned(
+            top: MediaQuery.of(context).padding.top+12,
+            left: 16,
+            right: 16,
+            child: const SearchBarWidget(),),
 
 
 
